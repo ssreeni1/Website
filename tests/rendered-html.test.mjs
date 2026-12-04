@@ -243,18 +243,18 @@ test("serves the linked Collection archive without descriptions", async () => {
   const current = html.match(/<ol[^>]*id="collection-period-list-current"[^>]*>([\s\S]*?)<\/ol>/)?.[1];
   const archive = html.match(/<ol[^>]*id="collection-period-list-archive"[^>]*>([\s\S]*?)<\/ol>/)?.[1];
   assert.ok(current && archive);
+  assert.deepEqual(
+    [...current.matchAll(/href="([^"]+)"/g)].map((match) => match[1]),
+    [
+      "/collections/painting-scenes",
+      "/collections/a-waltz-at-the-end-of-history",
+    ],
+  );
   for (const href of [
-    "/collections/painting-scenes",
-    "/collections/a-waltz-at-the-end-of-history",
+    "/collections/flow",
     "https://x.com/sanlsrni/status/2059710155881677025",
     "https://atlaseternal.xyz",
     "https://superpositioned.co",
-  ]) {
-    assert.ok(current.includes(`href="${href}"`), href);
-    assert.ok(!archive.includes(`href="${href}"`), href);
-  }
-  for (const href of [
-    "/collections/flow",
     "/collections/fossil-fools",
     "/collections/things-hidden-since-foundation-of-blockspace",
     "/collections/consensus-capital-markets",
@@ -289,16 +289,16 @@ test("Find numbers Collection entries with current first, then archive, both new
     "/", "/about", "/truth", "/collection",
     "/collections/painting-scenes",
     "/collections/a-waltz-at-the-end-of-history",
-    "https://x.com/sanlsrni/status/2059710155881677025",
-    "https://atlaseternal.xyz",
-    "https://superpositioned.co",
     "/collections/flow",
     "/collections/fossil-fools",
     "/collections/technoeschatology",
     "/collections/diffusion-is-all-you-need",
     "/collections/five-lines",
+    "https://x.com/sanlsrni/status/2059710155881677025",
     "/collections/permanence-is-the-rarest-asset-class",
+    "https://atlaseternal.xyz",
     "https://pain.flights",
+    "https://superpositioned.co",
     "/collections/when-everything-goes-to-zero",
     "/collections/hyperspeculation-genesis-ii",
     "/collections/shigetas-dream", "/collections/genesis-i",

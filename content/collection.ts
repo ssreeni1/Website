@@ -16,9 +16,11 @@ const externalEntries = [
 ];
 
 // Select keeps Painting Scenes and A Waltz at the End of History.
-// Every other essay is archived here, or by the year rule below.
-// External projects are not essays and stay on that year rule.
+// Every other essay and project is archived here, or by the year rule below.
 const archivedUrls = new Set([
+  "https://x.com/sanlsrni/status/2059710155881677025",
+  "https://atlaseternal.xyz",
+  "https://superpositioned.co",
   "https://pain.flights",
   "/collections/when-everything-goes-to-zero",
   "/collections/permanence-is-the-rarest-asset-class",
