@@ -43,7 +43,7 @@ export default function AboutPage() {
           <a href="https://www.dragonfly.xyz" {...externalLinkProps}>places</a>.
           I also graduated from{" "}
           <a href="https://met.berkeley.edu/" {...externalLinkProps}>Cal</a>;
-          Go Bears.
+          Go Bears!
         </p>
 
         <p>

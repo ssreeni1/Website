@@ -157,7 +157,7 @@ test("serves the linked About page", async () => {
     assert.match(html, /diffusion of this technology is one of our most critical imperatives/);
     assert.match(html, /MOBA\/TCG\/roguelike games and love motorsports and climbing/);
     assert.doesNotMatch(html, /Heartstone|Hearthstone|top 500/);
-    assert.match(html, /Go Bears\./);
+    assert.match(html, /Go Bears!/);
     assert.match(html, /I also think a lot about/);
     assert.doesNotMatch(html, /Beyond my work/);
     assert.match(html, /If any of that is interesting, please reach out\./);
