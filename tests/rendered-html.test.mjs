@@ -171,7 +171,10 @@ test("serves the linked About page", async () => {
     assert.match(html, /https:\/\/atlaseternal\.xyz/);
     assert.match(html, /https:\/\/center\.study\//);
     assert.match(html, /https:\/\/x\.com\/sanlsrni/);
-    assert.doesNotMatch(html, /https:\/\/www\.linkedin\.com\/in\/snlsrn\//);
+    assert.match(
+      html,
+      /href="https:\/\/www\.linkedin\.com\/in\/snlsrn\/"[^>]*>\s*LI\s*<\/a>/,
+    );
     assert.match(html, /href="\/investments\/">\$<\/a>/);
     assert.match(html, /Home\s*<span>\[H\]<\/span>/);
     assert.match(html, /About\s*<span>\[A\]<\/span>/);
