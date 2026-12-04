@@ -15,12 +15,18 @@ const externalEntries = [
   { title: "RICKS Mechanism Analysis", date: "2021-10-01", url: "https://observablehq.com/@ssreeni1/picklerick" },
 ];
 
+// Select keeps Painting Scenes and A Waltz at the End of History.
+// Every other essay is archived here, or by the year rule below.
+// External projects are not essays and stay on that year rule.
 const archivedUrls = new Set([
   "https://pain.flights",
   "/collections/when-everything-goes-to-zero",
   "/collections/permanence-is-the-rarest-asset-class",
   "/collections/technoeschatology",
   "/collections/fossil-fools",
+  "/collections/flow",
+  "/collections/diffusion-is-all-you-need",
+  "/collections/five-lines",
 ]);
 
 const datedEntries = [

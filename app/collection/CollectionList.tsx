@@ -29,12 +29,11 @@ export function CollectionList({ entries }: CollectionListProps) {
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const periods = useMemo<CollectionPeriod[]>(() => {
     const indexedEntries = entries.map((entry, index) => ({ entry, index }));
-    const currentYear = entries.at(0)?.date.slice(0, 4) ?? "2026";
 
     return [
       {
         id: "current",
-        label: currentYear,
+        label: "Select",
         entries: indexedEntries.filter(
           ({ entry }) => !entry.archived,
         ),

@@ -155,8 +155,12 @@ test("serves the linked About page", async () => {
     assert.match(html, /Saneel Sreeni/);
     assert.match(html, /I currently run independent AI deployments for enterprises/);
     assert.match(html, /diffusion of this technology is one of our most critical imperatives/);
-    assert.match(html, /MOBA\/TCG\/roguelike games/);
-    assert.match(html, /If any of that is interesting, please reach out!/);
+    assert.match(html, /MOBA\/TCG\/roguelike games and love motorsports and climbing/);
+    assert.doesNotMatch(html, /Heartstone|Hearthstone|top 500/);
+    assert.match(html, /Go Bears!/);
+    assert.match(html, /I also think a lot about/);
+    assert.doesNotMatch(html, /Beyond my work/);
+    assert.match(html, /If any of that is interesting, please reach out\./);
     assert.doesNotMatch(html, /frontier agentic systems/);
     assert.match(html, /https:\/\/ritual\.net/);
     assert.match(html, /https:\/\/accomplice\.co/);
@@ -231,16 +235,45 @@ test("serves the linked Collection archive without descriptions", async () => {
     html,
     /id="collection-period-archive"[^>]*role="tab"[^>]*aria-controls="collection-period-list-archive"[^>]*aria-selected="false"/,
   );
-  assert.match(html, /\[(?:<!-- -->)?2026(?:<!-- -->)?\]/);
+  assert.match(html, /\[(?:<!-- -->)?Select(?:<!-- -->)?\]/);
+  assert.doesNotMatch(html, /\[(?:<!-- -->)?2026(?:<!-- -->)?\]/);
   assert.match(html, /\[(?:<!-- -->)?ARCHIVE(?:<!-- -->)?\]/);
   assert.match(html, /id="collection-period-list-current"/);
   assert.match(html, /id="collection-period-list-archive"[^>]*hidden=""/);
   const current = html.match(/<ol[^>]*id="collection-period-list-current"[^>]*>([\s\S]*?)<\/ol>/)?.[1];
   const archive = html.match(/<ol[^>]*id="collection-period-list-archive"[^>]*>([\s\S]*?)<\/ol>/)?.[1];
   assert.ok(current && archive);
-  for (const href of ["https://pain.flights", "/collections/when-everything-goes-to-zero", "/collections/permanence-is-the-rarest-asset-class", "/collections/technoeschatology", "/collections/fossil-fools"]) {
-    assert.ok(!current.includes(`href="${href}"`));
-    assert.ok(archive.includes(`href="${href}"`));
+  for (const href of [
+    "/collections/painting-scenes",
+    "/collections/a-waltz-at-the-end-of-history",
+    "https://x.com/sanlsrni/status/2059710155881677025",
+    "https://atlaseternal.xyz",
+    "https://superpositioned.co",
+  ]) {
+    assert.ok(current.includes(`href="${href}"`), href);
+    assert.ok(!archive.includes(`href="${href}"`), href);
+  }
+  for (const href of [
+    "/collections/flow",
+    "/collections/fossil-fools",
+    "/collections/things-hidden-since-foundation-of-blockspace",
+    "/collections/consensus-capital-markets",
+    "/collections/technoeschatology",
+    "/collections/diffusion-is-all-you-need",
+    "/collections/five-lines",
+    "/collections/permanence-is-the-rarest-asset-class",
+    "/collections/when-everything-goes-to-zero",
+    "/collections/hyperspeculation-genesis-ii",
+    "/collections/shigetas-dream",
+    "/collections/genesis-i",
+    "/collections/the-hedonists-stone",
+    "/collections/speculation-is-dead",
+    "/collections/building-trading",
+    "https://pain.flights",
+    "https://observablehq.com/@ssreeni1/picklerick",
+  ]) {
+    assert.ok(!current.includes(`href="${href}"`), href);
+    assert.ok(archive.includes(`href="${href}"`), href);
   }
   assert.doesNotMatch(html, /id="collection-year-(?:2025|2021)"/);
   assert.match(html, /Use up and down arrow keys to change selection/);
@@ -254,16 +287,16 @@ test("Find numbers Collection entries with current first, then archive, both new
   assert.ok(directory);
   const expected = [
     "/", "/about", "/truth", "/collection",
-    "/collections/flow",
     "/collections/painting-scenes",
     "/collections/a-waltz-at-the-end-of-history",
-    "/collections/diffusion-is-all-you-need",
-    "/collections/five-lines",
     "https://x.com/sanlsrni/status/2059710155881677025",
     "https://atlaseternal.xyz",
     "https://superpositioned.co",
+    "/collections/flow",
     "/collections/fossil-fools",
     "/collections/technoeschatology",
+    "/collections/diffusion-is-all-you-need",
+    "/collections/five-lines",
     "/collections/permanence-is-the-rarest-asset-class",
     "https://pain.flights",
     "/collections/when-everything-goes-to-zero",
