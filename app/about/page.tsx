@@ -70,6 +70,12 @@ export default function AboutPage() {
           <a href="https://x.com/sanlsrni" {...externalLinkProps}>
             X
           </a>
+          <a
+            href="https://www.linkedin.com/in/snlsrn/"
+            {...externalLinkProps}
+          >
+            LI
+          </a>
           <Link href="/truth/">?</Link>
           <Link href="/investments/">$</Link>
         </nav>
