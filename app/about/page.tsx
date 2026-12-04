@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About — Saneel Sreeni",
   description:
-    "Saneel Sreeni works with companies to implement frontier agentic systems.",
+    "Saneel Sreeni runs independent AI deployments for enterprises.",
   alternates: {
     canonical: "/about/",
   },
@@ -23,60 +23,52 @@ export default function AboutPage() {
         <h1 id="about-title">About Saneel Sreeni</h1>
 
         <p>
-          Currently, I&apos;m exploring while independently working with
-          companies to build and deploy frontier agentic systems for them. My
-          work spans both legacy and technology-forward industries.
+          I currently run independent AI deployments for enterprises. I
+          believe the diffusion of this technology is one of our most critical
+          imperatives.
         </p>
 
         <p>
-          Most recently, I was on the founding team at{" "}
+          Previously, I&apos;ve worked on infra for{" "}
           <a href="https://ritual.net" {...externalLinkProps}>
-            Ritual
+            autonomous intelligence
           </a>
-          , which builds infrastructure for autonomous intelligence, and a
-          Investor at{" "}
-          <a href="https://accomplice.co" {...externalLinkProps}>
-            Accomplice
+          ,{" "}
+          <a href="https://www.aniccaresearch.tech" {...externalLinkProps}>
+            derivative markets
+          </a>{" "}
+          for BTC miners, and was an investor at{" "}
+          <a href="https://accomplice.co" {...externalLinkProps}>some</a>{" "}
+          <a href="https://polychain.capital" {...externalLinkProps}>great</a>{" "}
+          <a href="https://www.dragonfly.xyz" {...externalLinkProps}>places</a>.
+          I also graduated from{" "}
+          <a href="https://met.berkeley.edu/" {...externalLinkProps}>Cal</a>;
+          Go Bears!
+        </p>
+
+        <p>
+          I play a lot of backgammon, MOBA/TCG/roguelike games (was top 500
+          Heartstone a lifetime ago!) and love motorsports and climbing.
+        </p>
+
+        <p>
+          Beyond my work, I think a lot about{" "}
+          <a href="https://atlaseternal.xyz" {...externalLinkProps}>
+            cultural permanence
+          </a>
+          , frontier markets, and{" "}
+          <a href="https://center.study/" {...externalLinkProps}>
+            philosophy/theology
           </a>
           .
         </p>
 
-        <p>
-          In a previous life, I worked on derivative markets for BTC miners,
-          an assortment of investing/data science at a few venture/liquid
-          funds, and graduated from{" "}
-          <a href="https://met.berkeley.edu/" {...externalLinkProps}>
-            UC Berkeley&apos;s M.E.T.
-          </a>{" "}
-          program.
-        </p>
-
-        <p>
-          I&apos;m strongly interested in the diffusion of technology in
-          service of humanity, the synthesis of new institutions/structures,{" "}
-          <a
-            href="https://x.com/sanlsrni/status/2054306602849652752"
-            {...externalLinkProps}
-          >
-            economics of permanence
-          </a>
-          , frontier markets,{" "}
-          <a href="https://center.study/" {...externalLinkProps}>
-            center studies
-          </a>
-          , and philosophy/theology generally.
-        </p>
+        <p>If any of that is interesting, please reach out!</p>
 
 
         <nav className="about-socials" aria-label="Social profiles">
           <a href="https://x.com/sanlsrni" {...externalLinkProps}>
             X
-          </a>
-          <a
-            href="https://www.linkedin.com/in/snlsrn/"
-            {...externalLinkProps}
-          >
-            LI
           </a>
           <Link href="/truth/">?</Link>
           <Link href="/investments/">$</Link>
