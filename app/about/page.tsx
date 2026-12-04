@@ -43,16 +43,16 @@ export default function AboutPage() {
           <a href="https://www.dragonfly.xyz" {...externalLinkProps}>places</a>.
           I also graduated from{" "}
           <a href="https://met.berkeley.edu/" {...externalLinkProps}>Cal</a>;
-          Go Bears!
+          Go Bears.
         </p>
 
         <p>
-          I play a lot of backgammon, MOBA/TCG/roguelike games (was top 500
-          Heartstone a lifetime ago!) and love motorsports and climbing.
+          I play a lot of backgammon, MOBA/TCG/roguelike games and love
+          motorsports and climbing.
         </p>
 
         <p>
-          Beyond my work, I think a lot about{" "}
+          I also think a lot about{" "}
           <a href="https://atlaseternal.xyz" {...externalLinkProps}>
             cultural permanence
           </a>
@@ -63,7 +63,7 @@ export default function AboutPage() {
           .
         </p>
 
-        <p>If any of that is interesting, please reach out!</p>
+        <p>If any of that is interesting, please reach out.</p>
 
 
         <nav className="about-socials" aria-label="Social profiles">
