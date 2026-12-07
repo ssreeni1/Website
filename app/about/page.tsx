@@ -23,7 +23,7 @@ export default function AboutPage() {
         <h1 id="about-title">About Saneel Sreeni</h1>
 
         <p>
-          I work on diffusing frontier intelligence to our most critical
+          I work on diffusing technology to our most critical
           industries.
         </p>
 
