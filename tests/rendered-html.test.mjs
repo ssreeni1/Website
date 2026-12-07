@@ -153,7 +153,8 @@ test("serves the linked About page", async () => {
     const html = await response.text();
     assert.match(html, /<title>About — Saneel Sreeni<\/title>/i);
     assert.match(html, /Saneel Sreeni/);
-    assert.match(html, /I work on diffusing frontier intelligence to our most critical industries/);
+    assert.match(html, /I work on diffusing technology to our most critical industries/);
+    assert.doesNotMatch(html, /frontier intelligence/);
     assert.match(html, /I\u2019ve been fortunate enough to wear many different/);
     assert.match(
       html,
