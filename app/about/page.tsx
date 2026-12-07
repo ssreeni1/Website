@@ -23,25 +23,19 @@ export default function AboutPage() {
         <h1 id="about-title">About Saneel Sreeni</h1>
 
         <p>
-          I currently run independent AI deployments for enterprises. I
-          believe the diffusion of this technology is one of our most critical
-          imperatives.
+          I work on diffusing frontier intelligence to our most critical
+          industries.
         </p>
 
         <p>
-          Previously, I&apos;ve worked on infra for{" "}
-          <a href="https://ritual.net" {...externalLinkProps}>
-            autonomous intelligence
-          </a>
-          ,{" "}
-          <a href="https://www.aniccaresearch.tech" {...externalLinkProps}>
-            derivative markets
+          I’ve been fortunate enough to wear many different{" "}
+          <a
+            href="https://www.linkedin.com/in/snlsrn/"
+            {...externalLinkProps}
+          >
+            hats
           </a>{" "}
-          for BTC miners, and was an investor at{" "}
-          <a href="https://accomplice.co" {...externalLinkProps}>some</a>{" "}
-          <a href="https://polychain.capital" {...externalLinkProps}>great</a>{" "}
-          <a href="https://www.dragonfly.xyz" {...externalLinkProps}>places</a>.
-          I also graduated from{" "}
+          in my life. I also went to{" "}
           <a href="https://met.berkeley.edu/" {...externalLinkProps}>Cal</a>;
           Go Bears!
         </p>
@@ -69,12 +63,6 @@ export default function AboutPage() {
         <nav className="about-socials" aria-label="Social profiles">
           <a href="https://x.com/sanlsrni" {...externalLinkProps}>
             X
-          </a>
-          <a
-            href="https://www.linkedin.com/in/snlsrn/"
-            {...externalLinkProps}
-          >
-            LI
           </a>
           <Link href="/truth/">?</Link>
           <Link href="/investments/">$</Link>
