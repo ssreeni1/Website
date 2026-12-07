@@ -153,8 +153,16 @@ test("serves the linked About page", async () => {
     const html = await response.text();
     assert.match(html, /<title>About — Saneel Sreeni<\/title>/i);
     assert.match(html, /Saneel Sreeni/);
-    assert.match(html, /I currently run independent AI deployments for enterprises/);
-    assert.match(html, /diffusion of this technology is one of our most critical imperatives/);
+    assert.match(html, /I work on diffusing frontier intelligence to our most critical industries/);
+    assert.match(html, /I\u2019ve been fortunate enough to wear many different/);
+    assert.match(
+      html,
+      /href="https:\/\/www\.linkedin\.com\/in\/snlsrn\/"[^>]*>\s*hats\s*<\/a>/,
+    );
+    assert.doesNotMatch(html, />\s*LI\s*</);
+    assert.match(html, /I also went to[\s\S]*href="https:\/\/met\.berkeley\.edu\/"[^>]*>\s*Cal\s*<\/a>;/);
+    assert.doesNotMatch(html, /I currently run independent AI deployments for enterprises/);
+    assert.doesNotMatch(html, /Previously, I/);
     assert.match(html, /MOBA\/TCG\/roguelike games and love motorsports and climbing/);
     assert.doesNotMatch(html, /Heartstone|Hearthstone|top 500/);
     assert.match(html, /Go Bears!/);
@@ -162,19 +170,15 @@ test("serves the linked About page", async () => {
     assert.doesNotMatch(html, /Beyond my work/);
     assert.match(html, /If any of that is interesting, please reach out\./);
     assert.doesNotMatch(html, /frontier agentic systems/);
-    assert.match(html, /https:\/\/ritual\.net/);
-    assert.match(html, /https:\/\/accomplice\.co/);
-    assert.match(html, /https:\/\/www\.aniccaresearch\.tech/);
-    assert.match(html, /https:\/\/polychain\.capital/);
-    assert.match(html, /https:\/\/www\.dragonfly\.xyz/);
+    assert.doesNotMatch(html, /https:\/\/ritual\.net/);
+    assert.doesNotMatch(html, /https:\/\/accomplice\.co/);
+    assert.doesNotMatch(html, /https:\/\/www\.aniccaresearch\.tech/);
+    assert.doesNotMatch(html, /https:\/\/polychain\.capital/);
+    assert.doesNotMatch(html, /https:\/\/www\.dragonfly\.xyz/);
     assert.match(html, /https:\/\/met\.berkeley\.edu\//);
     assert.match(html, /https:\/\/atlaseternal\.xyz/);
     assert.match(html, /https:\/\/center\.study\//);
     assert.match(html, /https:\/\/x\.com\/sanlsrni/);
-    assert.match(
-      html,
-      /href="https:\/\/www\.linkedin\.com\/in\/snlsrn\/"[^>]*>\s*LI\s*<\/a>/,
-    );
     assert.match(html, /href="\/investments\/">\$<\/a>/);
     assert.match(html, /Home\s*<span>\[H\]<\/span>/);
     assert.match(html, /About\s*<span>\[A\]<\/span>/);
